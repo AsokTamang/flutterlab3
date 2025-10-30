@@ -1,16 +1,7 @@
-# lab3
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+In this Lab 3 project, I developed a Flutter application that functions as a digital picture frame. Through this project, I learned how to:
+-Implement an automatic slideshow that cycles through images after a fixed period of time.
+-Use pause and resume functionality to control the slideshow state.
+-Upload image files to AWS S3 buckets and retrieve them via their public URLs.
+-Display remote images in Flutter using Image.network, making the app responsive across different screen sizes.
+-Apply custom borders and styling around images to enhance the digital frame appearance.
+-This project helped me gain hands-on experience in state management, remote image handling, and responsive UI design in Flutter.
